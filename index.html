@@ -1,12 +1,140 @@
 <!DOCTYPE html>
-  <html lang="tr">
-  <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Murat Şahin</title>
-  <style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;background:#fafafa;color:#222;text-align:center}h1{font-size:2.2rem;margin:0 0 .5rem}p{font-size:1.1rem;color:#666;margin:0}</style>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murat Şahin | Hesaplar</title>
+<meta name="description" content="Öğr. Gör. Dr. Murat Şahin'in akademik profilleri, sosyal medya hesapları ve web siteleri.">
+<style>
+  :root {
+    --bg: #f7f5f0; --surface: #ffffff; --ink: #1c2430; --muted: #5d6877;
+    --line: #e2ddd2; --accent: #0f4c5c; --on-accent: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12171d; --surface: #1a2129; --ink: #e8eaed; --muted: #9aa5b3;
+      --line: #2b3440; --accent: #7fc4d2; --on-accent: #0d1418;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; background: var(--bg); color: var(--ink);
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    display: flex; justify-content: center;
+  }
+  main { width: 100%; max-width: 480px; padding: 56px 20px 40px; }
+  .avatar {
+    width: 88px; height: 88px; border-radius: 50%; margin: 0 auto 18px;
+    background: var(--accent); color: var(--on-accent);
+    display: grid; place-items: center;
+    font: 700 32px Georgia, "Times New Roman", serif; letter-spacing: .02em;
+  }
+  h1 { font: 700 30px/1.15 Georgia, "Times New Roman", serif; text-align: center; margin: 0 0 6px; }
+  .sub { text-align: center; color: var(--muted); margin: 0 0 30px; font-size: 16px; }
+  h2 {
+    font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--muted); font-weight: 600; margin: 28px 4px 10px;
+  }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  a.btn {
+    display: flex; align-items: center; gap: 14px;
+    padding: 14px 18px; border-radius: 14px;
+    background: var(--surface); border: 1px solid var(--line);
+    color: var(--ink); text-decoration: none;
+    transition: transform .12s ease, border-color .12s ease, box-shadow .12s ease;
+  }
+  a.btn:hover, a.btn:focus-visible {
+    transform: translateY(-2px); border-color: var(--accent);
+    box-shadow: 0 6px 18px rgba(0,0,0,.08); outline: none;
+  }
+  a.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  a.btn.primary .d { color: inherit; opacity: .8; }
+  .ic {
+    flex: 0 0 38px; height: 38px; border-radius: 10px;
+    display: grid; place-items: center;
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    color: var(--accent); font-weight: 700; font-size: 14px;
+  }
+  .primary .ic { background: color-mix(in srgb, var(--on-accent) 20%, transparent); color: var(--on-accent); }
+  .tx { flex: 1; min-width: 0; }
+  .n { display: block; font-weight: 600; }
+  .d { display: block; font-size: 14px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .arr { color: var(--muted); font-size: 18px; }
+  .primary .arr { color: inherit; opacity: .8; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 36px; }
+  @media (prefers-reduced-motion: reduce) { a.btn { transition: none; } a.btn:hover { transform: none; } }
+</style>
 </head>
-  <body>
-  <main><h1>Murat Şahin</h1><p>Bu sayfa yapım aşamasındadır.</p></main>
-  </body>
-  </html>
+<body>
+<main>
+  <div class="avatar" aria-hidden="true">MŞ</div>
+  <h1>Murat Şahin</h1>
+  <p class="sub">Öğr. Gör. Dr. · Karadeniz Teknik Üniversitesi</p>
+
+  <ul>
+    <li><a class="btn primary" href="akademik.html">
+      <span class="ic" aria-hidden="true">★</span>
+      <span class="tx"><span class="n">Akademik Sayfam</span><span class="d">Yayınlar ve iletişim</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+    <li><a class="btn" href="mailto:murat.sahinn@ktu.edu.tr">
+      <span class="ic" aria-hidden="true">@</span>
+      <span class="tx"><span class="n">E-posta</span><span class="d">murat.sahinn@ktu.edu.tr</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+  </ul>
+
+  <h2>Akademik</h2>
+  <ul>
+    <li><a class="btn" href="https://avesis.ktu.edu.tr/murat.sahinn" target="_blank" rel="me noopener">
+      <span class="ic" aria-hidden="true">AV</span>
+      <span class="tx"><span class="n">KTÜ AVESİS</span><span class="d">avesis.ktu.edu.tr/murat.sahinn</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+    <li><a class="btn" href="https://orcid.org/0000-0001-8422-1350" target="_blank" rel="me noopener">
+      <span class="ic" aria-hidden="true">iD</span>
+      <span class="tx"><span class="n">ORCID</span><span class="d">0000-0001-8422-1350</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+  </ul>
+
+  <h2>Sosyal</h2>
+  <ul>
+    <li><a class="btn" href="https://www.linkedin.com/in/mrtshncom/" target="_blank" rel="me noopener">
+      <span class="ic" aria-hidden="true">in</span>
+      <span class="tx"><span class="n">LinkedIn</span><span class="d">linkedin.com/in/mrtshncom</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+    <li><a class="btn" href="https://www.youtube.com/@mrtshncom" target="_blank" rel="me noopener">
+      <span class="ic" aria-hidden="true">▶</span>
+      <span class="tx"><span class="n">YouTube</span><span class="d">@mrtshncom</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+    <li><a class="btn" href="https://github.com/mrtshncom" target="_blank" rel="me noopener">
+      <span class="ic" aria-hidden="true">GH</span>
+      <span class="tx"><span class="n">GitHub</span><span class="d">github.com/mrtshncom</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+    <!-- WhatsApp kanalı: davet bağlantısını href içine yazıp bu yorumu kaldırın
+    <li><a class="btn" href="https://whatsapp.com/channel/KANAL_KODU" target="_blank" rel="me noopener">
+      <span class="ic" aria-hidden="true">WA</span>
+      <span class="tx"><span class="n">WhatsApp Kanalı</span><span class="d">mrtshncom</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+    -->
+  </ul>
+
+  <h2>Web Siteleri</h2>
+  <ul>
+    <li><a class="btn" href="https://mrtshn.com/" target="_blank" rel="me noopener">
+      <span class="ic" aria-hidden="true">.com</span>
+      <span class="tx"><span class="n">mrtshn.com</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+    <li><a class="btn" href="https://mrtshn.net/" target="_blank" rel="me noopener">
+      <span class="ic" aria-hidden="true">.net</span>
+      <span class="tx"><span class="n">mrtshn.net</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+    <li><a class="btn" href="https://mrtshn.org/" target="_blank" rel="me noopener">
+      <span class="ic" aria-hidden="true">.org</span>
+      <span class="tx"><span class="n">mrtshn.org</span></span>
+      <span class="arr" aria-hidden="true">→</span></a></li>
+  </ul>
+
+  <footer>© <span id="y">2026</span> Murat Şahin</footer>
+</main>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
